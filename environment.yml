@@ -1,0 +1,28 @@
+name: IIBacFinder
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.8
+  - pip
+  - hmmer>=3.3
+  - diamond>=2.1
+  - r-base>=4.1
+  - r-ampir
+  - r-gggenes
+  - r-ggplot2
+  - r-cowplot
+  - r-ggrepel
+  - r-gridextra
+  - pandas=2.0
+  - numpy=1.24
+  - biopython
+  - pyfastx
+  - pysam
+  - tqdm
+  - matplotlib-base
+  - networkx
+  - scikit-learn=1.2
+  - pip:
+      - -r requirements.txt
+      - git+https://github.com/tlawrence3/amPEPpy.git
